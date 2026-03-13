@@ -1,0 +1,34 @@
+============================================================
+  VALIDATION REPORT
+  Generated : 2026-03-12 07:49:52
+  Script    : main.py
+  Log file  : /app/logs/260312/main_260312_074938.json
+============================================================
+
+ROW COUNTS
+----------------------------------------
+  source_a.json rows          : 99
+  source_b.json rows          : 99
+  Rows dropped (null id)      : 0
+  Rows after join             : 209
+  Final output rows           : 209
+
+COLUMN CHECK
+----------------------------------------
+  Expected columns            : 10
+  Actual columns              : 10
+  Column count OK             : YES
+
+FINAL OUTPUT SCHEMA
+----------------------------------------
+  |-- id: string (nullable = True)
+  |-- feed_provider_id: string (nullable = True)
+  |-- property_name: string (nullable = True)
+  |-- property_slug: string (nullable = True)
+  |-- country_code: string (nullable = True)
+  |-- currency: string (nullable = True)
+  |-- usd_price: double (nullable = False)
+  |-- star_rating: double (nullable = False)
+  |-- review_score: double (nullable = False)
+  |-- published: boolean (nullable = False)
+============================================================

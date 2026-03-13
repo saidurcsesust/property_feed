@@ -1,0 +1,9 @@
+{"timestamp": "2026-03-12 13:04:22", "level": "INFO", "logger": "main", "step": "spark_init", "message": "SparkSession created"}
+{"timestamp": "2026-03-12 13:04:28", "level": "INFO", "logger": "main", "step": "load", "message": "source_a loaded", "count": 99}
+{"timestamp": "2026-03-12 13:04:28", "level": "INFO", "logger": "main", "step": "load", "message": "source_b loaded", "count": 99}
+{"timestamp": "2026-03-12 13:04:29", "level": "INFO", "logger": "main", "step": "filter", "message": "Null id filter complete \u2014 dropped 0 row(s)", "dropped": 0}
+{"timestamp": "2026-03-12 13:04:30", "level": "INFO", "logger": "main", "step": "explode", "message": "Reviews exploded \u2014 209 rows (one per individual review)"}
+{"timestamp": "2026-03-12 13:04:31", "level": "INFO", "logger": "main", "step": "join", "message": "Join complete", "count": 209}
+{"timestamp": "2026-03-12 13:04:31", "level": "INFO", "logger": "main", "step": "transform", "message": "Output columns built OK"}
+{"timestamp": "2026-03-12 13:04:34", "level": "INFO", "logger": "main", "step": "report", "message": "Validation report written /home/w3e39/Documents/property_feed/output/validation_report.txt"}
+{"timestamp": "2026-03-12 13:04:39", "level": "INFO", "logger": "main", "step": "shutdown", "message": "Pipeline finished successfully !"}

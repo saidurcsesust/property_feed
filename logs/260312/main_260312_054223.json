@@ -1,0 +1,8 @@
+{"timestamp": "2026-03-12 05:42:27", "level": "INFO", "logger": "main", "step": "spark_init", "message": "SparkSession created"}
+{"timestamp": "2026-03-12 05:42:32", "level": "INFO", "logger": "main", "step": "load", "message": "source_a loaded", "count": 99}
+{"timestamp": "2026-03-12 05:42:33", "level": "INFO", "logger": "main", "step": "load", "message": "source_b loaded", "count": 99}
+{"timestamp": "2026-03-12 05:42:33", "level": "INFO", "logger": "main", "step": "filter", "message": "Null id filter complete \u2014 dropped 0 row(s)", "dropped": 0}
+{"timestamp": "2026-03-12 05:42:34", "level": "INFO", "logger": "main", "step": "join", "message": "Join complete", "count": 99}
+{"timestamp": "2026-03-12 05:42:34", "level": "INFO", "logger": "main", "step": "transform", "message": "Output columns built OK"}
+{"timestamp": "2026-03-12 05:42:37", "level": "INFO", "logger": "main", "step": "report", "message": "Validation report written /app/output/validation_report.txt"}
+{"timestamp": "2026-03-12 05:42:39", "level": "INFO", "logger": "main", "step": "shutdown", "message": "Pipeline finished successfully !"}

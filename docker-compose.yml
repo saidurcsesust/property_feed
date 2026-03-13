@@ -1,0 +1,47 @@
+services:
+
+  pipeline:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: property_feed_pipeline
+    command: python main.py
+    environment:
+      - JAVA_HOME=/opt/java/openjdk
+      - PYTHONUNBUFFERED=1
+      - SPARK_LOCAL_IP=127.0.0.1
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output
+      - ./logs:/app/logs
+    networks:
+      - pipeline_net
+    restart: "no"
+
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: property_feed_tests
+    command: >
+      python -m pytest test_main.py
+        -v
+        --tb=short
+        --no-header
+    environment:
+      - JAVA_HOME=/opt/java/openjdk
+      - PYTHONUNBUFFERED=1
+      - SPARK_LOCAL_IP=127.0.0.1
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output
+      - ./logs:/app/logs
+    networks:
+      - pipeline_net
+    restart: "no"
+    profiles:
+      - test
+
+networks:
+  pipeline_net:
+    driver: bridge

@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+
+# Virtual environments
+env/
+
+# Test 
+.pytest_cache/
+
+# Output & logs
+output/
+logs/
+
